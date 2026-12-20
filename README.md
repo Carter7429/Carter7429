@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello world, I'm Carter7429 🌌
 
-<!--
-**Carter7429/Carter7429** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Debugging something, probably
 
-Here are some ideas to get you started:
+Hi there! I'm a product engineer who enjoys fountain pens. Conversational Polish. Exploring compilers and runtimes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Speaks Latvian
+
+**A few things about me:** Test automation engineer · Ruby.
+
+**Things I build with:** Python & Flask, Haskell, Python & FastAPI, Dart, Perl
+
+**Right now:** Exploring debugging; Building a local-first app; Learning Scala and Elixir.
+
+**Beyond code:** Loves film photography and yoga. Weekends are for side projects and long walks.
+
+Happy coding!
